@@ -1,4 +1,4 @@
 {
-  "name": "timestamp-microservice",
+  "name": "@fcc/timestamp-microservice",
   "type": "module"
 }
