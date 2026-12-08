@@ -1,5 +1,5 @@
 {
-  "name": "@fcc/personal-profile-app",
+  "name": "@fcc-projects/personal-profile-app",
   "type": "module",
   "scripts": {
     "start": "node server.js"
