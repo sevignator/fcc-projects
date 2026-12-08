@@ -1,0 +1,16 @@
+{
+  "name": "fcc",
+  "private": true,
+  "description": "freeCodeCamp certification projects",
+  "author": "Mikaël Sévigny",
+  "type": "module",
+  "scripts": {},
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.26.0",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.26.0"
+}
