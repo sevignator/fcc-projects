@@ -1,5 +1,5 @@
 {
-  "name": "@fcc/chat-app",
+  "name": "@fcc-projects/chat-app",
   "type": "module",
   "scripts": {
     "start": "node server.js"
